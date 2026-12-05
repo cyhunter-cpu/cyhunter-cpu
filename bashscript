@@ -1,0 +1,20 @@
+cat index.html | grep "href=" | cut -d "/" -f 3 | grep "\." | sort -u > cisco
+
+
+
+command         |   explain
+------------------------------------------------
+cat             | show the file content. 
+index.html      | html home page of cisco (The file containing the HTML source code)
+|  (	Pipe)     | Sends the output of one command to the next command as input.
+grep	          | Global Regular Expression Print	Searches \for lines containing a specified pattern.
+\"href="	      | Search pattern	Selects lines containing the HTML attribute used to specify a link's destination.
+cut             |	Cut text	Extracts specific fields or characters from each line.
+-d "/"          |	Delimiter	Specifies / as the character used to separate fields.
+-f 3	          | Field number	Selects the third field after splitting each line.
+grep "\."	      | Search for a dot	Selects lines containing a literal period (.).
+sort	          | Sort	Sorts the output alphabetically.
+-u  	Unique	  | Removes duplicate lines after sorting.
+>	              | Output redirection	Sends the final output to a file instead of displaying it in the terminal.
+cisco          	| Output file	The file where the final results are saved.
+
