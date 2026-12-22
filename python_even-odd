@@ -1,0 +1,10 @@
+
+try:
+    num1 = float(input("enter a number to calcuate even or odd ?  "))
+
+    if (num1%2) == 0: 
+        print(num1 , "is even number")
+    else:
+        print(num1,"is odd number")
+except:
+    print("enter a number not a string")
